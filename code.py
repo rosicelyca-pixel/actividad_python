@@ -1,5 +1,5 @@
-user=input("Ingrese su usuario: ")
-contra=int(input("Ingrese su contraseña: "))
+usuario=input("ingrese su usuario: ")
+contraseña=int(input("ingrese su contraseña: "))
 
 while user!=input and contra!=123456:
     print("Sus datos son invalidos, ingrese nuevamente")
